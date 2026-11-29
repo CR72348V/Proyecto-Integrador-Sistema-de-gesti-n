@@ -1,4 +1,3 @@
-// CLASE LIBRO
 class Libro {
   int id;
   String titulo;
@@ -17,7 +16,6 @@ class Libro {
   });
 
   void mostrarInfo() {
-    print('--------------------------------');
     print('ID: $id');
     print('Título: $titulo');
     print('Autor: $autor');

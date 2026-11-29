@@ -1,6 +1,3 @@
-
-// CLASE USUARIO
-
 class Usuario {
   int id;
   String nombre;
@@ -13,7 +10,6 @@ class Usuario {
   });
 
   void mostrarInfo() {
-    print('--------------------------------');
     print('ID: $id');
     print('Nombre: $nombre');
     print('Matrícula: $matricula');
